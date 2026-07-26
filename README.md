@@ -56,11 +56,6 @@ ExeToMsiRepackager/
 (`$PSScriptRoot`), pas au dossier courant du terminal — tout reste au même
 endroit peu importe d'où tu lances `Repackage.ps1`.
 
-> Si tu mets ce dépôt sur GitHub, ajoute un `.gitignore` excluant au minimum
-> `Installers/*.exe`, `Repack/`, et tout `*.msi`/`*.log` — les installeurs
-> et les artefacts générés (les snapshots `before.json`/`after.json` peuvent
-> peser plusieurs centaines de Mo) n'ont rien à faire dans l'historique git.
-
 ## Utilisation rapide (interactif)
 
 ```powershell
